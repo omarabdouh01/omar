@@ -1,0 +1,69 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    
+}
+header {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    background-color: wheat;
+}
+.nav-logo {
+    height: 100px;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-navbar {
+    height: 100px;
+    width: 69%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-navbar nav ul {
+    display: flex;
+    list-style: none;
+}
+.nav-navbar nav ul li {
+    margin: 0px 90px;
+}
+.home-sec {
+    height: 500px;
+    width: 100%;
+    background-color: antiquewhite;
+    display: flex;
+}
+.welcome {
+    height: 500px;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.welcome-two {
+    height: 300px;
+    width: 500px;
+}
+.welcome-two h2 {
+    font-size: 60px;
+}
+.welcome-two p {
+    font-size: 40px;
+    margin: 40px 0px;
+    color: gray;
+}
+.welcome-two button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: wheat;
+}
+.welcome-pic {
+    height: 500px;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
